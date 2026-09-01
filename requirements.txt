@@ -6,4 +6,4 @@
 # Document extras only (pdf, docx, pptx, xlsx, xls, outlook). The markitdown[all]
 # bundle additionally pulls audio/youtube/azure deps that are not needed for
 # document-to-markdown conversion and break resolution on bleeding-edge Python.
-markitdown[pdf,docx,pptx,xlsx,xls,outlook]==0.1.6
+markitdown[pdf,docx,pptx,xlsx,xls,outlook]==0.1.7
